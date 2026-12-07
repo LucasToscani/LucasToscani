@@ -1,3 +1,8 @@
+<div align="center">
+  <img src="assets/github-banner.png"
+       width="100%"
+       alt="Lucas Toscani - Full Stack Developer">
+</div>
 
 <div align="center">
 
@@ -76,8 +81,4 @@ Projeto de desenvolvimento de website institucional.
 
 </div>
 
-<div align="center">
-  <img src="assets/github-banner.png"
-       width="100%"
-       alt="Lucas Toscani - Full Stack Developer">
-</div>
+
