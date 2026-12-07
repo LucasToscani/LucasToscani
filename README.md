@@ -1,110 +1,97 @@
 
-<!-- ================= BANNER ================= -->
-
+<!-- BANNER PRINCIPAL -->
 <p align="center">
-  <img src="https://raw.githubusercontent.com/LucasToscani/LucasToscani/main/github-banner.png"
-       width="100%"
-       alt="Lucas Toscani - Full Stack Developer"/>
+  <img src="https://raw.githubusercontent.com/LucasToscani/LucasToscani/main/github-banner.png" width="100%" alt="Lucas Toscani - Desenvolvedor Full Stack"/>
 </p>
 
 <h1 align="center">Lucas Toscani</h1>
 
-<h3 align="center">Full Stack Developer | Tecnologia & Inovação</h3>
+<h3 align="center">Desenvolvedor de Software | Full Stack</h3>
 
 <p align="center">
-  Desenvolvendo soluções digitais, aprendendo continuamente e transformando ideias em código.
+  Transformando ideias em soluções digitais através da tecnologia.
 </p>
 
 <p align="center">
   <a href="https://lucastoscani.netlify.app">
-    <img src="https://img.shields.io/badge/PORTFÓLIO-6C63FF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfólio"/>
+    <img src="https://img.shields.io/badge/MEU_PORTFÓLIO-7657FF?style=for-the-badge&logo=googlechrome&logoColor=white"/>
   </a>
   <a href="https://www.linkedin.com/in/lucas-toscani-686558196/">
-    <img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+    <img src="https://img.shields.io/badge/LINKEDIN-1769AA?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
   <a href="mailto:toscanilucas25@gmail.com">
-    <img src="https://img.shields.io/badge/EMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+    <img src="https://img.shields.io/badge/CONTATO-8B5CF6?style=for-the-badge&logo=gmail&logoColor=white"/>
   </a>
 </p>
 
 ---
 
-## 👨‍💻 Sobre mim
+## ✦ SOBRE MIM
 
-Sou formado em **Análise e Desenvolvimento de Sistemas** e tenho interesse em desenvolvimento de software e soluções tecnológicas.
+Sou formado em **Análise e Desenvolvimento de Sistemas**, com interesse em desenvolvimento de software, tecnologia e inovação.
 
-Atualmente, busco ampliar meus conhecimentos e transformar minha experiência prática em projetos que resolvam problemas reais.
+Gosto de transformar problemas em soluções práticas, desenvolver projetos e explorar novas tecnologias.
 
-- 🎓 Formação em Análise e Desenvolvimento de Sistemas.
-- 💻 Interesse em desenvolvimento Full Stack.
-- 🌐 Conhecimentos em desenvolvimento web.
-- 🗄️ Experiência acadêmica com bancos de dados.
-- 🚀 Em constante evolução e aberto a novos desafios na área de TI.
+- 🎓 Análise e Desenvolvimento de Sistemas
+- 💻 Desenvolvimento Web e Full Stack
+- 🗄️ Banco de dados e desenvolvimento backend
+- 🚀 Aprendizado contínuo e evolução profissional
 
 ---
 
-## 🛠️ Tecnologias e ferramentas
+## ✦ TECNOLOGIAS
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,php,mysql,python,java,c,git,github,vscode" alt="Tecnologias e ferramentas"/>
+  <img src="https://skillicons.dev/icons?i=html,css,js,php,mysql,python,java,c,git,github,vscode&theme=dark" alt="Tecnologias"/>
 </p>
 
 ---
 
-## 🚀 Projetos em destaque
+## ✦ PROJETOS EM DESTAQUE
 
-### 🍃 EcoFood
-Plataforma que conecta estabelecimentos com alimentos excedentes a instituições que precisam de doações, incentivando o aproveitamento de alimentos.
-
-**Tecnologias:** PHP, MySQL, HTML, CSS e JavaScript.
-
-### 🚗 ProtecSeguros
-Website voltado à apresentação de serviços de seguros de veículos, com foco em organização, navegação e experiência do usuário.
-
-**Tecnologias:** HTML, CSS e JavaScript.
-
-### ⛪ Site Igreja
-Projeto web institucional desenvolvido para apresentar informações e conteúdos de uma igreja.
-
-**Tecnologias:** HTML, CSS e JavaScript.
-
----
-
-## 📊 GitHub Statistics
-
-<p align="center">
-  <img height="165em"
-       src="https://github-readme-stats.vercel.app/api?username=LucasToscani&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true"
-       alt="Estatísticas do GitHub"/>
-  <img height="165em"
-       src="https://github-readme-stats.vercel.app/api/top-langs/?username=LucasToscani&layout=compact&theme=tokyonight&hide_border=true"
-       alt="Linguagens mais utilizadas"/>
-</p>
+<table>
+  <tr>
+    <td width="50%">
+      <h3>🍃 EcoFood</h3>
+      <p>Plataforma que conecta estabelecimentos com excedentes alimentares a instituições que precisam de doações.</p>
+      <p><strong>PHP · MySQL · HTML · CSS · JavaScript</strong></p>
+    </td>
+    <td width="50%">
+      <h3>🚗 ProtecSeguros</h3>
+      <p>Website para apresentação de serviços de seguros de veículos, com foco em organização e experiência do usuário.</p>
+      <p><strong>HTML · CSS · JavaScript</strong></p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2">
+      <h3>⛪ Site Igreja</h3>
+      <p>Projeto web institucional para divulgação de informações e conteúdos de uma igreja.</p>
+      <p><strong>HTML · CSS · JavaScript</strong></p>
+    </td>
+  </tr>
+</table>
 
 ---
 
-## 📈 Atividade no GitHub
+## ✦ GITHUB EM NÚMEROS
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=LucasToscani&theme=tokyo-night&hide_border=true"
-       width="100%"
-       alt="Gráfico de atividade do GitHub"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=LucasToscani&show_icons=true&hide_border=true&bg_color=0D1117&title_color=9B8CFF&icon_color=7C6AFF&text_color=FFFFFF&include_all_commits=true" height="165" alt="Estatísticas do GitHub"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=LucasToscani&layout=compact&hide_border=true&bg_color=0D1117&title_color=9B8CFF&text_color=FFFFFF" height="165" alt="Linguagens mais utilizadas"/>
 </p>
 
 ---
 
-## 📬 Vamos nos conectar?
+## ✦ CONECTE-SE COMIGO
 
 <p align="center">
-  <a href="https://lucastoscani.netlify.app">Portfólio</a> •
-  <a href="https://www.linkedin.com/in/lucas-toscani-686558196/">LinkedIn</a> •
-  <a href="mailto:toscanilucas25@gmail.com">E-mail</a>
+  <a href="https://lucastoscani.netlify.app">🌐 Portfólio</a>
+  &nbsp; • &nbsp;
+  <a href="https://www.linkedin.com/in/lucas-toscani-686558196/">💼 LinkedIn</a>
+  &nbsp; • &nbsp;
+  <a href="mailto:toscanilucas25@gmail.com">✉️ E-mail</a>
 </p>
 
 <p align="center">
-  <i>"A tecnologia transforma ideias em possibilidades."</i>
-</p>
-
-<p align="center">
-  Obrigado por visitar meu perfil! 🚀
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7657FF,50:4263EB,100:8B5CF6&height=100&section=footer" width="100%" alt="Rodapé decorativo"/>
 </p>
