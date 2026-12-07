@@ -1,84 +1,91 @@
-<div align="center">
-  <img src="https://github.com/LucasToscani/LucasToscani/raw/main/assets/github-banner.png" 
-       alt="Lucas Toscani - Full Stack Developer"
-       width="100%">
-</div>
 
-<div align="center">
+<!-- BANNER -->
+<p align="center">
+  <img src="https://raw.githubusercontent.com/LucasToscani/LucasToscani/main/assets/github-banner.png" width="100%" alt="Lucas Toscani - Full Stack Developer"/>
+</p>
 
-# 👨‍💻 Lucas Toscani
+<h1 align="center">Lucas Toscani</h1>
 
-### Full Stack Developer | Tecnologia & Inovação
+<h3 align="center">
+  Full Stack Developer | Tecnologia & Inovação
+</h3>
 
-Desenvolvendo soluções digitais, aprendendo continuamente e transformando ideias em código.
+<p align="center">
+  Desenvolvedor em constante evolução, criando soluções digitais e transformando ideias em código.
+</p>
 
-[![Portfolio](https://img.shields.io/badge/PORTFÓLIO-0078D4?style=for-the-badge&logo=googlechrome&logoColor=white)](https://lucastoscani.netlify.app)
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/lucas-toscani-686558196/)
-
-</div>
+<p align="center">
+  <a href="https://lucastoscani.netlify.app">
+    <img src="https://img.shields.io/badge/PORTFÓLIO-6C63FF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfólio"/>
+  </a>
+  <a href="https://www.linkedin.com/in/lucas-toscani-686558196/">
+    <img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+  <a href="mailto:toscanilucas25@gmail.com">
+    <img src="https://img.shields.io/badge/EMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+  </a>
+</p>
 
 ---
 
-## 🚀 Sobre mim
+## 👨‍💻 Sobre mim
 
-Sou formado em **Análise e Desenvolvimento de Sistemas**, apaixonado por tecnologia e desenvolvimento de soluções digitais.
+- 🎓 Formado em **Análise e Desenvolvimento de Sistemas**.
+- 💻 Desenvolvedor com foco em desenvolvimento Full Stack.
+- 🚀 Interesse em desenvolvimento web, backend e tecnologia.
+- 📚 Sempre aprendendo novas ferramentas e aprimorando minhas habilidades.
+- 🎯 Buscando oportunidades para crescer profissionalmente na área de TI.
 
-Tenho interesse em desenvolvimento Full Stack, atuando tanto no Frontend quanto no Backend, buscando sempre evoluir minhas habilidades técnicas.
+---
 
-- 💻 Foco: Desenvolvimento Full Stack.
-- 🌱 Aprendizado contínuo e desenvolvimento de projetos.
-- 🧠 Interesse em tecnologia, inovação e resolução de problemas.
-- 🎯 Objetivo: crescer profissionalmente na área de desenvolvimento.
+## 🛠️ Tecnologias e ferramentas
 
-## 🛠️ Tecnologias
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,js,php,mysql,python,java,c,git,github,vscode" alt="Tecnologias"/>
+</p>
 
-<div align="center">
+---
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+## 🚀 Projetos em destaque
 
-</div>
+### 🍃 EcoFood
+Plataforma desenvolvida para conectar estabelecimentos que possuem alimentos excedentes a instituições que precisam de doações.
 
-## 📌 Projetos em destaque
+**Tecnologias:** PHP, MySQL, HTML, CSS e JavaScript.
 
-### 🌱 EcoFood
-Plataforma que conecta estabelecimentos doadores de alimentos a instituições sociais.
+### 🚗 ProtecSeguros
+Website desenvolvido para apresentar serviços relacionados a seguros de veículos, com foco em organização e experiência do usuário.
 
-### 🚘 ProtecSeguros
-Projeto de website voltado ao segmento de seguros de veículos.
+**Tecnologias:** HTML, CSS e JavaScript.
 
 ### ⛪ Site Igreja
-Projeto de desenvolvimento de website institucional.
+Projeto de desenvolvimento web voltado à apresentação de informações e conteúdos institucionais de uma igreja.
 
-## 📊 GitHub Stats
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=LucasToscani&show_icons=true&theme=github_dark&hide_border=true" />
-
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=LucasToscani&layout=compact&theme=github_dark&hide_border=true" />
-
-</div>
+**Tecnologias:** HTML, CSS e JavaScript.
 
 ---
 
-## 📫 Contato
+## 📊 Estatísticas do GitHub
 
-- 🌐 [Meu Portfólio](https://lucastoscani.netlify.app)
-- 💼 [LinkedIn](https://www.linkedin.com/in/lucas-toscani-686558196/)
-- 📧 toscanilucas25@gmail.com
+<p align="center">
+  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=LucasToscani&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true" alt="Estatísticas do GitHub"/>
+  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=LucasToscani&layout=compact&theme=tokyonight" alt="Linguagens mais utilizadas"/>
+</p>
 
-<div align="center">
+---
 
-**Sempre aprendendo. Sempre construindo. 🚀**
+## 📈 Minha atividade
 
-</div>
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=LucasToscani&theme=tokyo-night&hide_border=true" width="100%" alt="Gráfico de atividade"/>
+</p>
 
+---
 
+<p align="center">
+  <b>“A tecnologia transforma ideias em possibilidades.”</b>
+</p>
+
+<p align="center">
+  Obrigado por visitar meu perfil! 🚀
+</p>
