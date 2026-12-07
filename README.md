@@ -4,7 +4,11 @@
 -->
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/LucasToscani/LucasToscani/main/Baixar%20GIF%20animado.gif" width="100%" alt="Background animado Apple + Tech — Lucas Toscani" />
+  <img src="https://raw.githubusercontent.com/LucasToscani/LucasToscani/main/github-banner.png" width="100%" alt="Lucas Toscani — Desenvolvedor de Software" />
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/LucasToscani/LucasToscani/main/Baixar%20GIF%20animado.gif" width="100%" alt="Animação de fundo Apple + Tech em azul e violeta" />
 </p>
 
 <h1 align="center">Lucas Toscani</h1>
