@@ -1,10 +1,10 @@
 <!--
   Perfil profissional — Lucas Toscani
-  Tema: Tech Modern (azul, violeta e gradientes)
+  Tema: Apple + Tech (azul, violeta e gradientes animados)
 -->
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/LucasToscani/LucasToscani/main/github-banner.png" width="100%" alt="Lucas Toscani — Desenvolvedor de Software" />
+  <img src="https://raw.githubusercontent.com/LucasToscani/LucasToscani/main/Baixar%20GIF%20animado.gif" width="100%" alt="Background animado Apple + Tech — Lucas Toscani" />
 </p>
 
 <h1 align="center">Lucas Toscani</h1>
